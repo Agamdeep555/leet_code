@@ -1,0 +1,7 @@
+.env
+.env.tmp
+.browser-profile/
+.state/
+.venv/
+__pycache__/
+solutions/
